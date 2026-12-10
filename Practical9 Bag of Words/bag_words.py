@@ -14,3 +14,5 @@ print(vectorizer.get_feature_names_out())
 
 print("Bag of Words matrix:")
 print(matrix.toarray())
+
+pip install scikit-learn
